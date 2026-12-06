@@ -17,7 +17,7 @@ in real operations, with security, traceability and a human in the loop.
 
 ## Stack
 
-Python (Django, FastAPI, Flask), JavaScript, React, Next.js, HTMX, Tailwind CSS, Flutter, SQL
+Python (Django, FastAPI, Flask), Go (learning), PHP, JavaScript, React, Next.js, HTMX, Tailwind CSS, Flutter, SQL
 (PostgreSQL, MySQL, SQLite), MongoDB, Docker, Linux, Windows, GitHub Actions, Ollama, Whisper.
 
 ## Projects
